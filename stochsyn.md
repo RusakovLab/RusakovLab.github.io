@@ -49,5 +49,35 @@ The file assets/MatLab.zip is still in the repository.
 - **MATLAB version**: [MatLab.zip]({{ '/assets/MatLab.zip' | relative_url }})
 {% endcomment %}
 
+#### Video Tutorials
+Four short videos (about two minutes each, with captions and no sound) show how to work with the program:
+
+<div class="stochsyn-videos">
+  <figure>
+    <video controls preload="none" playsinline poster="{{ '/assets/Video_1A_from_neuroalgebra.jpg' | relative_url }}">
+      <source src="{{ '/assets/Video_1A_from_neuroalgebra.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>1. Download, first launch and a quick test run</figcaption>
+  </figure>
+  <figure>
+    <video controls preload="none" playsinline poster="{{ '/assets/Video_2_Setting_up_the_model.jpg' | relative_url }}">
+      <source src="{{ '/assets/Video_2_Setting_up_the_model.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>2. Setting up the model</figcaption>
+  </figure>
+  <figure>
+    <video controls preload="none" playsinline poster="{{ '/assets/Video_3_Running_the_simulation.jpg' | relative_url }}">
+      <source src="{{ '/assets/Video_3_Running_the_simulation.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>3. Running the simulation</figcaption>
+  </figure>
+  <figure>
+    <video controls preload="none" playsinline poster="{{ '/assets/Video_4_Results.jpg' | relative_url }}">
+      <source src="{{ '/assets/Video_4_Results.mp4' | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>4. Reading, comparing and saving the results</figcaption>
+  </figure>
+</div>
+
 #### Documentation and Support
 For guidance and questions, please consult our [Support Page]({% link support.md %}) and join the discussion on the [Neuroalgebra Forum](https://forum.neuroalgebra.net/).
