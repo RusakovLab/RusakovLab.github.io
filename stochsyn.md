@@ -50,7 +50,7 @@ The file assets/MatLab.zip is still in the repository.
 {% endcomment %}
 
 #### Video Tutorials
-Four short videos (about two minutes each, with captions and no sound) show how to work with the program:
+Four short videos (two to three minutes each, with voice-over and subtitles) show how to work with the program:
 
 <div class="stochsyn-videos">
   <figure>
