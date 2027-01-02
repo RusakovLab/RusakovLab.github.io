@@ -105,10 +105,99 @@
   <li>adopts all common brain cell databases for cell model import.</li>
 </ul>
 
+<h4 id="what-is-new-in-version-202701">What is new in version 2027.01</h4>
+
+<p>Released in January 2027. Details are in the <a href="/assets/BRAINCELL_User_Guide_2027.01.pdf">User Guide</a>, sections 1.2 and 1.3. To download: <a href="/tools.html">Tools Page</a>. Version 2026.03, used in the published paper, <a href="/tools.html">stays available</a>.</p>
+
+<p><strong>Several cells in one model</strong></p>
+
+<ul>
+  <li>Neurons and astrocytes work together as equal cells. Any of them can be clamped, stimulated, bleached and given its own biophysics.</li>
+  <li>Synapses, gap junctions and random synaptic inputs between and on any cells.</li>
+  <li>A whole model can be saved as one readable text file (scene) and built again from it.</li>
+  <li>Multi-cell models can be exported and loaded again as many times as needed. They use several processor cores automatically.</li>
+</ul>
+
+<p><strong>Ions and transmitters</strong></p>
+
+<ul>
+  <li>K+, Na+, Cl-, glutamate and GABA can diffuse together in one extracellular space around all cells.</li>
+  <li>Models with a closed ion balance: a report that shows where each ion went, cell swelling, background tissue.</li>
+</ul>
+
+<p><strong>Myelin, nerve and glia</strong></p>
+
+<ul>
+  <li>Myelin on the axon of any neuron, with a separate glial cell for each internode.</li>
+  <li>Several axons in one nerve with common extracellular K+, oligodendrocytes, and astrocytes at the nodes of Ranvier.</li>
+  <li>Pulse trains, blockers of channels and pumps for a chosen time, conduction velocity.</li>
+</ul>
+
+<p><strong>Gap junctions and calcium</strong></p>
+
+<ul>
+  <li>IP3 and Ca2+ can pass between cells through gap junctions, so a calcium signal can spread from one astrocyte to the next.</li>
+  <li>IP3 can diffuse along the processes of a cell.</li>
+  <li>Gap junctions inside an astrocyte can be placed only where its processes touch.</li>
+</ul>
+
+<p><strong>Cells from databases</strong></p>
+
+<ul>
+  <li>Search and download from NeuroMorpho.org inside BrainCell.</li>
+  <li>Neurons, astrocytes and synapses from the MICrONS data set.</li>
+</ul>
+
+<p><strong>Without the graphical interface</strong></p>
+
+<ul>
+  <li>Models can be built and run from the command line on Linux.</li>
+</ul>
+
+<p><strong>NEURON 8.2 and NEURON 9</strong></p>
+
+<ul>
+  <li>BrainCell works with both. NEURON 9 uses other random numbers, so models with random places or random inputs give slightly different results in the two versions. Without randomness the results are the same.</li>
+</ul>
+
+<p><strong>Speed</strong></p>
+
+<ul>
+  <li>On Windows the mechanisms are compiled with optimization, so many simulations are faster, especially with NEURON 9.</li>
+</ul>
+
+<p><strong>Documentation and checks</strong></p>
+
+<ul>
+  <li>A new User Guide with a reference of the windows and step-by-step examples.</li>
+  <li>An automatic check of the program: <code class="language-plaintext highlighter-rouge">_Testing/auto/run_tests.bat</code>.</li>
+</ul>
+
+<h5 id="corrected-the-results-of-older-models-can-change">Corrected: the results of older models can change</h5>
+
+<ul>
+  <li>Temperature: astrocytes are loaded and exported at 34 °C (before: 6.3 °C).</li>
+  <li>Calcium and IP3 dynamics (<code class="language-plaintext highlighter-rouge">cadifus</code>): the rates of IP3 production and removal, the resting IP3.</li>
+  <li>Glutamate transporter (<code class="language-plaintext highlighter-rouge">GluTrans</code>) and GABA transporters (<code class="language-plaintext highlighter-rouge">GAT1_Bicho</code>, <code class="language-plaintext highlighter-rouge">GAT1_current</code>).</li>
+  <li>Diffusion of K+ and Na+ inside the cell (<code class="language-plaintext highlighter-rouge">kdifl</code>, <code class="language-plaintext highlighter-rouge">nadifl</code>) and of K+ around the myelinated axon.</li>
+  <li>Myelinated axon: size of the initial segment, channels of the soma and dendrites, the K+ gate of the nodes of Ranvier.</li>
+  <li>Gap junctions inside an astrocyte are connected to the chosen partner and follow its voltage. <code class="language-plaintext highlighter-rouge">Gap40</code>, <code class="language-plaintext highlighter-rouge">Gap43</code>, <code class="language-plaintext highlighter-rouge">Gap45</code>: -85 mV on the other side by default (before: 0 mV).</li>
+  <li>Local field potential: computed from the total membrane current, in microvolts; leaves and spines are included, the current of gap junctions is not a source.</li>
+  <li>Extracellular K+ near thick parts of the cell was too high.</li>
+  <li>Start concentrations of Cl-, glutamate, GABA and ATP.</li>
+</ul>
+
+<h5 id="after-the-update">After the update</h5>
+
+<ul>
+  <li>If you update the files yourself, without the installer, close BrainCell and run <code class="language-plaintext highlighter-rouge">build_mechs.bat</code>.</li>
+  <li>Exported models keep their own copy of the mechanisms. Load them into BrainCell and export them again to get the corrections.</li>
+</ul>
+
 <h4 id="installation-and-documentation">Installation and Documentation</h4>
 <p>You have to register on <a href="https://forum.neuroalgebra.net/">Neuroalgebra Forum</a> to install and explore BRAINCELL. 
 From installation to simulations to output analyses, our in-depth user manual provides the guidance you need to 
-harness the full potential of BRAINCELL: <a href="/assets/BRAINCELL_User_Guide.pdf">BRAINCELL User Guide</a>. 
+harness the full potential of BRAINCELL: User Guide as a <a href="/assets/BRAINCELL_User_Guide_2027.01.pdf">PDF file</a> or an <a href="/assets/BRAINCELL_User_Guide_2027.01.html">HTML page</a>. 
 For detailed installation instructions please refer to our <a href="/tools.html">Tools Page</a>.</p>
 
 <h4 id="support">Support</h4>

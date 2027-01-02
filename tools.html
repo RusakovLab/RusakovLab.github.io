@@ -127,10 +127,17 @@
     <p><strong>Installation:</strong></p>
 
     <p><em>Update BRAINCELL</em> (Windows W10/W11 64-bit installers; choose one):<br />
-<a href="/assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe">BrainCell-2026.03_x86_64_Neuron_9_Setup.exe</a> – bundled with NEURON 9.0.2 and Python 3.11<br />
-<a href="/assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe">BrainCell-2026.03_x86_64_Neuron_8_Setup.exe</a> – bundled with NEURON 8.2.2 and Python 3.11<br />
-No Anaconda or separate NEURON installation is required. Only one of the two versions can be installed at a time.<br />
-<strong>Important note:</strong> To run the Setup you will require password which you can find after
+<a href="/assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe">BrainCell-2027.01_x86_64_Neuron_9_Setup.exe</a> – bundled with NEURON 9.0.2 and Python 3.11<br />
+<a href="/assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe">BrainCell-2027.01_x86_64_Neuron_8_Setup.exe</a> – bundled with NEURON 8.2.2 and Python 3.11<br />
+No Anaconda or separate NEURON installation is required. Only one of the two versions can be installed at a time.<br /></p>
+
+    <p><em>BRAINCELL without the installer</em> (for computers where NEURON and Python are already installed; choose the archive for your version of NEURON):<br />
+<a href="/assets/BrainCell-2027.01_Neuron_9.zip">BrainCell-2027.01_Neuron_9.zip</a> – for NEURON 9.0.2<br />
+<a href="/assets/BrainCell-2027.01_Neuron_8.zip">BrainCell-2027.01_Neuron_8.zip</a> – for NEURON 8.2.2<br /></p>
+
+    <p><strong>What is new in version 2027.01:</strong> see the <a href="/braincell.html#what-is-new-in-version-202701">list of changes</a>. Some corrections can change the results of older models.<br /></p>
+
+    <p><strong>Important note:</strong> To run the Setup or to open a ZIP archive you will require a password which you can find after
 <strong><a href="https://forum.neuroalgebra.net/ucp.php?mode=register" target="_blank">[Registration at our FORUM]</a></strong>.<br /></p>
 
     <p><strong>Installation instructions:</strong></p>
@@ -142,9 +149,18 @@ No Anaconda or separate NEURON installation is required. Only one of the two ver
     </ul>
 
     <p><strong>Documentation:</strong> 
-<a href="/assets/BRAINCELL_User_Guide.pdf">PDF file</a>, or in Word format
-<a href="/assets/BRAINCELL_User_Guide.docx">BRAINCELL_User_Guide.docx</a>
-(alternatively, check <a href="/brdoc.html">experimental PDF-&gt;HTML conversion</a>).</p>
+User Guide for version 2027.01: <a href="/assets/BRAINCELL_User_Guide_2027.01.pdf">PDF file</a> or
+<a href="/assets/BRAINCELL_User_Guide_2027.01.html">HTML page</a>.</p>
+
+    <p><strong>Version 2026.03, used in the published paper:</strong><br />
+To repeat the results of the paper, use this version: the corrections in version 2027.01 can change the results.</p>
+
+    <ul>
+      <li><a href="/assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe">BrainCell-2026.03_x86_64_Neuron_9_Setup.exe</a> – bundled with NEURON 9.0.2 and Python 3.11</li>
+      <li><a href="/assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe">BrainCell-2026.03_x86_64_Neuron_8_Setup.exe</a> – bundled with NEURON 8.2.2 and Python 3.11</li>
+      <li>User Guide for version 2026.03: <a href="/assets/BRAINCELL_User_Guide.pdf">PDF file</a>, <a href="/assets/BRAINCELL_User_Guide.docx">Word file</a>, <a href="/brdoc.html">HTML conversion of an early version</a></li>
+      <li><code class="language-plaintext highlighter-rouge">cloudpackage-v1.zip</code> for computers with NEURON and Python is available on the <a href="https://forum.neuroalgebra.net" target="_blank">forum</a></li>
+    </ul>
 
     <p><strong>AI Agent Resources:</strong>
 Get started with BRAINCELL using our comprehensive guides:</p>
@@ -204,11 +220,11 @@ To register at the forum follow this link:
 <p><em>You already have NEURON and Python working</em></p>
 
 <ol>
-  <li>Download <code class="language-plaintext highlighter-rouge">cloudpackage-v1.zip</code> from <a href="https://forum.neuroalgebra.net" target="_blank">forum</a> - <strong><a href="https://forum.neuroalgebra.net/ucp.php?mode=register" target="_blank">Registration required</a></strong></li>
+  <li>Download <a href="/assets/BrainCell-2027.01_Neuron_9.zip">BrainCell-2027.01_Neuron_9.zip</a> (NEURON 9.0.2) or <a href="/assets/BrainCell-2027.01_Neuron_8.zip">BrainCell-2027.01_Neuron_8.zip</a> (NEURON 8.2.2). The password is available after <a href="https://forum.neuroalgebra.net/ucp.php?mode=register" target="_blank">forum registration</a></li>
   <li>Create folder: <code class="language-plaintext highlighter-rouge">C:\braincell</code> (Windows) or <code class="language-plaintext highlighter-rouge">~/braincell</code> (Mac/Linux)</li>
   <li><strong>Unblock the ZIP:</strong> Right-click → Properties → ☑️ Unblock → Apply (Windows only)</li>
   <li>Extract ZIP to your folder</li>
-  <li><strong>Windows:</strong> Unblock <code class="language-plaintext highlighter-rouge">init.bat</code>, then double-click it</li>
+  <li><strong>Windows:</strong> Open the folder <code class="language-plaintext highlighter-rouge">BrainCell-2027.01</code>, unblock <code class="language-plaintext highlighter-rouge">init.bat</code>, then double-click it. If NEURON reports a problem with <code class="language-plaintext highlighter-rouge">nrnmech.dll</code>, your version of NEURON is different: close BrainCell and run <code class="language-plaintext highlighter-rouge">build_mechs.bat</code></li>
   <li><strong>Mac/Linux:</strong> The graphical environment is not yet available on these platforms. To run an exported model, compile the mechanisms with <code class="language-plaintext highlighter-rouge">nrnivmodl</code> (put the MOD files from <code class="language-plaintext highlighter-rouge">Mechanisms/Common/MOD_files</code> and <code class="language-plaintext highlighter-rouge">Mechanisms/Neuron/MOD_files</code> – or <code class="language-plaintext highlighter-rouge">Mechanisms/Astrocyte/MOD_files</code> for astrocyte models – into one folder and run <code class="language-plaintext highlighter-rouge">nrnivmodl</code> there; the <code class="language-plaintext highlighter-rouge">nrnmech.dll</code> files in the package are Windows-only), then launch via <code class="language-plaintext highlighter-rouge">nrniv -python &lt;exported_model&gt;.hoc</code></li>
 </ol>
 
@@ -223,7 +239,7 @@ To register at the forum follow this link:
 
 <p><strong>All-in-One Installer (Recommended):</strong></p>
 <ol>
-  <li>Download <a href="/assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe">BrainCell-2026.03_x86_64_Neuron_9_Setup.exe</a> (NEURON 9.0.2) or <a href="/assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe">BrainCell-2026.03_x86_64_Neuron_8_Setup.exe</a> (NEURON 8.2.2)</li>
+  <li>Download <a href="/assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe">BrainCell-2027.01_x86_64_Neuron_9_Setup.exe</a> (NEURON 9.0.2) or <a href="/assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe">BrainCell-2027.01_x86_64_Neuron_8_Setup.exe</a> (NEURON 8.2.2)</li>
   <li>Password available after <a href="https://forum.neuroalgebra.net/ucp.php?mode=register" target="_blank">forum registration</a></li>
   <li>Run the installer</li>
   <li>Follow installation prompts</li>
@@ -324,7 +340,7 @@ pip <span class="nb">install</span> <span class="nt">-r</span> https://neuroalge
 
 <p>After removing everything, follow <a href="#category-2--fresh-install">Category 2 Fresh Install</a>.</p>
 
-<p><strong>Recommended:</strong> Use the all-in-one installer for Windows: <a href="/assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe">BrainCell-2026.03_x86_64_Neuron_9_Setup.exe</a> (NEURON 9.0.2) or <a href="/assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe">BrainCell-2026.03_x86_64_Neuron_8_Setup.exe</a> (NEURON 8.2.2).</p>
+<p><strong>Recommended:</strong> Use the all-in-one installer for Windows: <a href="/assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe">BrainCell-2027.01_x86_64_Neuron_9_Setup.exe</a> (NEURON 9.0.2) or <a href="/assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe">BrainCell-2027.01_x86_64_Neuron_8_Setup.exe</a> (NEURON 8.2.2).</p>
 
 <p><strong>Time:</strong> 45-75 minutes</p>
 
@@ -385,8 +401,8 @@ pip <span class="nb">install</span> <span class="nt">-r</span> https://neuroalge
 
 <hr />
 
-<p><strong>BrainCell Version:</strong> 2026.03<br />
-<strong>Installation Guide Last Updated:</strong> March 2026</p>
+<p><strong>BrainCell Version:</strong> 2027.01<br />
+<strong>Installation Guide Last Updated:</strong> January 2027</p>
 
   </div>
 
