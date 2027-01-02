@@ -19,10 +19,78 @@ layout: page
 
 
 
+#### What is new in version 2027.01
+{: #what-is-new-in-version-202701}
+
+Released in January 2027. Details are in the [User Guide]({% link assets/BRAINCELL_User_Guide_2027.01.pdf %}), sections 1.2 and 1.3. To download: [Tools Page]({% link tools.md %}). Version 2026.03, used in the published paper, [stays available]({% link tools.md %}).
+
+**Several cells in one model**
+
+- Neurons and astrocytes work together as equal cells. Any of them can be clamped, stimulated, bleached and given its own biophysics.
+- Synapses, gap junctions and random synaptic inputs between and on any cells.
+- A whole model can be saved as one readable text file (scene) and built again from it.
+- Multi-cell models can be exported and loaded again as many times as needed. They use several processor cores automatically.
+
+**Ions and transmitters**
+
+- K+, Na+, Cl-, glutamate and GABA can diffuse together in one extracellular space around all cells.
+- Models with a closed ion balance: a report that shows where each ion went, cell swelling, background tissue.
+
+**Myelin, nerve and glia**
+
+- Myelin on the axon of any neuron, with a separate glial cell for each internode.
+- Several axons in one nerve with common extracellular K+, oligodendrocytes, and astrocytes at the nodes of Ranvier.
+- Pulse trains, blockers of channels and pumps for a chosen time, conduction velocity.
+
+**Gap junctions and calcium**
+
+- IP3 and Ca2+ can pass between cells through gap junctions, so a calcium signal can spread from one astrocyte to the next.
+- IP3 can diffuse along the processes of a cell.
+- Gap junctions inside an astrocyte can be placed only where its processes touch.
+
+**Cells from databases**
+
+- Search and download from NeuroMorpho.org inside BrainCell.
+- Neurons, astrocytes and synapses from the MICrONS data set.
+
+**Without the graphical interface**
+
+- Models can be built and run from the command line on Linux.
+
+**NEURON 8.2 and NEURON 9**
+
+- BrainCell works with both. NEURON 9 uses other random numbers, so models with random places or random inputs give slightly different results in the two versions. Without randomness the results are the same.
+
+**Speed**
+
+- On Windows the mechanisms are compiled with optimization, so many simulations are faster, especially with NEURON 9.
+
+**Documentation and checks**
+
+- A new User Guide with a reference of the windows and step-by-step examples.
+- An automatic check of the program: `_Testing/auto/run_tests.bat`.
+
+##### Corrected: the results of older models can change
+
+- Temperature: astrocytes are loaded and exported at 34 °C (before: 6.3 °C).
+- Calcium and IP3 dynamics (`cadifus`): the rates of IP3 production and removal, the resting IP3.
+- Glutamate transporter (`GluTrans`) and GABA transporters (`GAT1_Bicho`, `GAT1_current`).
+- Diffusion of K+ and Na+ inside the cell (`kdifl`, `nadifl`) and of K+ around the myelinated axon.
+- Myelinated axon: size of the initial segment, channels of the soma and dendrites, the K+ gate of the nodes of Ranvier.
+- Gap junctions inside an astrocyte are connected to the chosen partner and follow its voltage. `Gap40`, `Gap43`, `Gap45`: -85 mV on the other side by default (before: 0 mV).
+- Local field potential: computed from the total membrane current, in microvolts; leaves and spines are included, the current of gap junctions is not a source.
+- Extracellular K+ near thick parts of the cell was too high.
+- Start concentrations of Cl-, glutamate, GABA and ATP.
+
+##### After the update
+
+- If you update the files yourself, without the installer, close BrainCell and run `build_mechs.bat`.
+- Exported models keep their own copy of the mechanisms. Load them into BrainCell and export them again to get the corrections.
+
 #### Installation and Documentation 
 You have to register on [Neuroalgebra Forum](https://forum.neuroalgebra.net/) to install and explore BRAINCELL. 
 From installation to simulations to output analyses, our in-depth user manual provides the guidance you need to 
-harness the full potential of BRAINCELL: [BRAINCELL User Guide]({% link assets/BRAINCELL_User_Guide.pdf %}). 
+harness the full potential of BRAINCELL: User Guide as a [PDF file]({% link assets/BRAINCELL_User_Guide_2027.01.pdf %}) or an [HTML page]({% link assets/BRAINCELL_User_Guide_2027.01.html %}). 
 For detailed installation instructions please refer to our [Tools Page]({% link tools.md %}).
 
 #### Support

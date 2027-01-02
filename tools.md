@@ -36,10 +36,17 @@ order: 20
    **Installation:** 
    
    *Update BRAINCELL* (Windows W10/W11 64-bit installers; choose one):<br>
-   [BrainCell-2026.03_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe %}) – bundled with NEURON 9.0.2 and Python 3.11<br>
-   [BrainCell-2026.03_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe %}) – bundled with NEURON 8.2.2 and Python 3.11<br>
+   [BrainCell-2027.01_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe %}) – bundled with NEURON 9.0.2 and Python 3.11<br>
+   [BrainCell-2027.01_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe %}) – bundled with NEURON 8.2.2 and Python 3.11<br>
    No Anaconda or separate NEURON installation is required. Only one of the two versions can be installed at a time.<br>
-   **Important note:** To run the Setup you will require password which you can find after
+
+   *BRAINCELL without the installer* (for computers where NEURON and Python are already installed; choose the archive for your version of NEURON):<br>
+   [BrainCell-2027.01_Neuron_9.zip]({% link assets/BrainCell-2027.01_Neuron_9.zip %}) – for NEURON 9.0.2<br>
+   [BrainCell-2027.01_Neuron_8.zip]({% link assets/BrainCell-2027.01_Neuron_8.zip %}) – for NEURON 8.2.2<br>
+
+   **What is new in version 2027.01:** see the [list of changes]({% link braincell.md %}#what-is-new-in-version-202701). Some corrections can change the results of older models.<br>
+
+   **Important note:** To run the Setup or to open a ZIP archive you will require a password which you can find after
    **[[Registration at our FORUM]](https://forum.neuroalgebra.net/ucp.php?mode=register){:target="_blank"}**.<br>
  
    **Installation instructions:**
@@ -49,10 +56,17 @@ order: 20
    - [Windows Sandbox testing guide](https://forum.neuroalgebra.net){:target="_blank"} - **[Registration required](https://forum.neuroalgebra.net/ucp.php?mode=register){:target="_blank"}**
 
    **Documentation:** 
-   [PDF file]({% link assets/BRAINCELL_User_Guide.pdf %}), or in Word format
-   [BRAINCELL_User_Guide.docx]({% link assets/BRAINCELL_User_Guide.docx %})
-   (alternatively, check [experimental PDF->HTML conversion]({% link brdoc.md %})).
+   User Guide for version 2027.01: [PDF file]({% link assets/BRAINCELL_User_Guide_2027.01.pdf %}) or
+   [HTML page]({% link assets/BRAINCELL_User_Guide_2027.01.html %}).
    
+   **Version 2026.03, used in the published paper:**<br>
+   To repeat the results of the paper, use this version: the corrections in version 2027.01 can change the results.
+
+   - [BrainCell-2026.03_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe %}) – bundled with NEURON 9.0.2 and Python 3.11
+   - [BrainCell-2026.03_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe %}) – bundled with NEURON 8.2.2 and Python 3.11
+   - User Guide for version 2026.03: [PDF file]({% link assets/BRAINCELL_User_Guide.pdf %}), [Word file]({% link assets/BRAINCELL_User_Guide.docx %}), [HTML conversion of an early version]({% link brdoc.md %})
+   - `cloudpackage-v1.zip` for computers with NEURON and Python is available on the [forum](https://forum.neuroalgebra.net){:target="_blank"}
+
    **AI Agent Resources:**
    Get started with BRAINCELL using our comprehensive guides:
 
@@ -101,11 +115,11 @@ order: 20
 ### Category 1 – Quick Setup
 *You already have NEURON and Python working*
 
-1. Download `cloudpackage-v1.zip` from [forum](https://forum.neuroalgebra.net){:target="_blank"} - **[Registration required](https://forum.neuroalgebra.net/ucp.php?mode=register){:target="_blank"}**
+1. Download [BrainCell-2027.01_Neuron_9.zip]({% link assets/BrainCell-2027.01_Neuron_9.zip %}) (NEURON 9.0.2) or [BrainCell-2027.01_Neuron_8.zip]({% link assets/BrainCell-2027.01_Neuron_8.zip %}) (NEURON 8.2.2). The password is available after [forum registration](https://forum.neuroalgebra.net/ucp.php?mode=register){:target="_blank"}
 2. Create folder: `C:\braincell` (Windows) or `~/braincell` (Mac/Linux)
 3. **Unblock the ZIP:** Right-click → Properties → ☑️ Unblock → Apply (Windows only)
 4. Extract ZIP to your folder
-5. **Windows:** Unblock `init.bat`, then double-click it
+5. **Windows:** Open the folder `BrainCell-2027.01`, unblock `init.bat`, then double-click it. If NEURON reports a problem with `nrnmech.dll`, your version of NEURON is different: close BrainCell and run `build_mechs.bat`
 6. **Mac/Linux:** The graphical environment is not yet available on these platforms. To run an exported model, compile the mechanisms with `nrnivmodl` (put the MOD files from `Mechanisms/Common/MOD_files` and `Mechanisms/Neuron/MOD_files` – or `Mechanisms/Astrocyte/MOD_files` for astrocyte models – into one folder and run `nrnivmodl` there; the `nrnmech.dll` files in the package are Windows-only), then launch via `nrniv -python <exported_model>.hoc`
 
 **Done!** BrainCell window opens (Windows only).
@@ -118,7 +132,7 @@ order: 20
 #### Windows (Easiest Method)
 
 **All-in-One Installer (Recommended):**
-1. Download [BrainCell-2026.03_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe %}) (NEURON 9.0.2) or [BrainCell-2026.03_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe %}) (NEURON 8.2.2)
+1. Download [BrainCell-2027.01_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe %}) (NEURON 9.0.2) or [BrainCell-2027.01_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe %}) (NEURON 8.2.2)
 2. Password available after [forum registration](https://forum.neuroalgebra.net/ucp.php?mode=register){:target="_blank"}
 3. Run the installer
 4. Follow installation prompts
@@ -209,7 +223,7 @@ Restart
 
 After removing everything, follow [Category 2 Fresh Install](#category-2--fresh-install).
 
-**Recommended:** Use the all-in-one installer for Windows: [BrainCell-2026.03_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_9_Setup.exe %}) (NEURON 9.0.2) or [BrainCell-2026.03_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2026.03_x86_64_Neuron_8_Setup.exe %}) (NEURON 8.2.2).
+**Recommended:** Use the all-in-one installer for Windows: [BrainCell-2027.01_x86_64_Neuron_9_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_9_Setup.exe %}) (NEURON 9.0.2) or [BrainCell-2027.01_x86_64_Neuron_8_Setup.exe]({% link assets/BrainCell-2027.01_x86_64_Neuron_8_Setup.exe %}) (NEURON 8.2.2).
 
 **Time:** 45-75 minutes
 
@@ -258,5 +272,5 @@ For those with Windows 10/11 Pro, you can test BrainCell in an isolated environm
 
 ---
 
-**BrainCell Version:** 2026.03  
-**Installation Guide Last Updated:** March 2026
+**BrainCell Version:** 2027.01  
+**Installation Guide Last Updated:** January 2027
